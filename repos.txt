@@ -13,3 +13,4 @@ NathanDeMaria/EndGame py-endgame-aws
 NathanDeMaria/aws-batch-optimization batch-core
 NathanDeMaria/cassandra
 NathanDeMaria/invisible-string backend
+NathanDeMaria/EndGame py-launcher
